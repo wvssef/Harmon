@@ -1,0 +1,308 @@
+{
+  "total": 43,
+  "successes": 43,
+  "failures": 0,
+  "results": [
+    {
+      "label": "Editing 01: editing-introduction",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/editing-01-editing-introduction.md",
+      "success": true,
+      "detail": "75 words",
+      "original_file": "01-Comedy - Editing Introduction from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Editing 02: reaction-shots",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/editing-02-reaction-shots.md",
+      "success": true,
+      "detail": "304 words",
+      "original_file": "02-Comedy - Reaction Shots from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Editing 03: choosing-when-to-show-wide",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/editing-03-choosing-when-to-show-wide.md",
+      "success": true,
+      "detail": "335 words",
+      "original_file": "03-Comedy - Choosing When To Show Wide from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Editing 04: digital-zooms-and-whip-pans",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/editing-04-digital-zooms-and-whip-pans.md",
+      "success": true,
+      "detail": "262 words",
+      "original_file": "04-Comedy - Digital Zooms And Whip Pans from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Editing 05: jump-cuts",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/editing-05-jump-cuts.md",
+      "success": true,
+      "detail": "457 words",
+      "original_file": "05-Comedy - Jump Cuts from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Editing 06: cut-aways",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/editing-06-cut-aways.md",
+      "success": true,
+      "detail": "314 words",
+      "original_file": "06-Comedy - Cut Aways from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Editing 07: musical-cues",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/editing-07-musical-cues.md",
+      "success": true,
+      "detail": "342 words",
+      "original_file": "07-Comedy - Musical Cues from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Editing 08: smash-cuts",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/editing-08-smash-cuts.md",
+      "success": true,
+      "detail": "240 words",
+      "original_file": "08-Comedy - Smash Cuts from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Editing 09: montages",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/editing-09-montages.md",
+      "success": true,
+      "detail": "202 words",
+      "original_file": "09-Comedy - Montages from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Editing 10: graphics",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/editing-10-graphics.md",
+      "success": true,
+      "detail": "449 words",
+      "original_file": "10-Comedy - Graphics from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Editing 11: push-it-till-it-breaks",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/editing-11-push-it-till-it-breaks.md",
+      "success": true,
+      "detail": "257 words",
+      "original_file": "11-Comedy - Push It Till It Breaks from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Editing 12: speed-it-up",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/editing-12-speed-it-up.md",
+      "success": true,
+      "detail": "436 words",
+      "original_file": "12-Comedy - Speed It Up from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Editing 13: j-l-cuts",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/editing-13-j-l-cuts.md",
+      "success": true,
+      "detail": "337 words",
+      "original_file": "13-Comedy - J&L Cuts from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Editing 14: sound-effects",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/editing-14-sound-effects.md",
+      "success": true,
+      "detail": "216 words",
+      "original_file": "14-Comedy - Sound Effects from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Editing 15: refine-endlessly",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/editing-15-refine-endlessly.md",
+      "success": true,
+      "detail": "336 words",
+      "original_file": "15-Comedy - Refine Endlessly from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Editing 16: sunk-cost-fallacy",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/editing-16-sunk-cost-fallacy.md",
+      "success": true,
+      "detail": "295 words",
+      "original_file": "16-Comedy - Sunk Cost Fallacy from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Editing 17: conclusion",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/editing-17-conclusion.md",
+      "success": true,
+      "detail": "127 words",
+      "original_file": "17-Comedy - Conclusion from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Filming 01: filming-intro",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/filming-01-filming-intro.md",
+      "success": true,
+      "detail": "442 words",
+      "original_file": "01-Comedy - Filming Intro from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Filming 02: coverage-is-key",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/filming-02-coverage-is-key.md",
+      "success": true,
+      "detail": "874 words",
+      "original_file": "02-Comedy - Coverage Is Key from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Filming 03: get-the-goods",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/filming-03-get-the-goods.md",
+      "success": true,
+      "detail": "328 words",
+      "original_file": "03-Comedy - Get The Goods from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Filming 04: give-the-audience",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/filming-04-give-the-audience.md",
+      "success": true,
+      "detail": "251 words",
+      "original_file": "04-Comedy - Give The Audience from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Filming 05: narration",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/filming-05-narration.md",
+      "success": true,
+      "detail": "345 words",
+      "original_file": "05-Comedy - Narration from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Filming 06: film-it-close-wide",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/filming-06-film-it-close-wide.md",
+      "success": true,
+      "detail": "400 words",
+      "original_file": "06-Comedy - Film It Close & Wide from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Filming 07: showing-less-is-more",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/filming-07-showing-less-is-more.md",
+      "success": true,
+      "detail": "218 words",
+      "original_file": "07-Comedy - Showing Less Is More from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Filming 08: juxtaposition",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/filming-08-juxtaposition.md",
+      "success": true,
+      "detail": "430 words",
+      "original_file": "08-Comedy - Juxtaposition from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Filming 09: snap-zooms",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/filming-09-snap-zooms.md",
+      "success": true,
+      "detail": "137 words",
+      "original_file": "09-Comedy - Snap Zooms from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Filming 10: copying-good-movies",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/filming-10-copying-good-movies.md",
+      "success": true,
+      "detail": "3 words",
+      "original_file": "10-Comedy - Copying Good Movies from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Filming 11: slow-zoom",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/filming-11-slow-zoom.md",
+      "success": true,
+      "detail": "147 words",
+      "original_file": "11-Comedy - Slow Zoom from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Filming 12: the-reveal",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/filming-12-the-reveal.md",
+      "success": true,
+      "detail": "321 words",
+      "original_file": "12-Comedy - The Reveal from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Filming 13: bait-and-switch-joke",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/filming-13-bait-and-switch-joke.md",
+      "success": true,
+      "detail": "534 words",
+      "original_file": "13-Comedy - Bait and Switch Joke from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Filming 14: counterintuitive-performance",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/filming-14-counterintuitive-performance.md",
+      "success": true,
+      "detail": "122 words",
+      "original_file": "14-Comedy - Counterintuitive Performance from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Filming 15: exaggerated-physical-comedy",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/filming-15-exaggerated-physical-comedy.md",
+      "success": true,
+      "detail": "610 words",
+      "original_file": "15-Comedy - Exaggerated Physical Comedy from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Filming 16: getting-the-best-comedic-delivery",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/filming-16-getting-the-best-comedic-delivery.md",
+      "success": true,
+      "detail": "250 words",
+      "original_file": "16-Comedy - Getting The Best Comedic Delivery from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Filming 17: matter-of-fact-delivery",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/filming-17-matter-of-fact-delivery.md",
+      "success": true,
+      "detail": "255 words",
+      "original_file": "17-Comedy - Matter of Fact Delivery from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Filming 18: reaction-shot",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/filming-18-reaction-shot.md",
+      "success": true,
+      "detail": "151 words",
+      "original_file": "18-Comedy - Reaction Shot from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Filming 19: props",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/filming-19-props.md",
+      "success": true,
+      "detail": "333 words",
+      "original_file": "19-Comedy - Props from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Filming 20: push-speed-of-performance",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/filming-20-push-speed-of-performance.md",
+      "success": true,
+      "detail": "368 words",
+      "original_file": "20-Comedy - Push Speed of Performance from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Filming 21: background-action",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/filming-21-background-action.md",
+      "success": true,
+      "detail": "111 words",
+      "original_file": "21-Comedy - Background Action from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Filming 22: use-different-lenses-for-comedic-effect",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/filming-22-use-different-lenses-for-comedic-effect.md",
+      "success": true,
+      "detail": "154 words",
+      "original_file": "22-Comedy - Use Different Lenses For Comedic Effect from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Filming 23: shocking-element",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/filming-23-shocking-element.md",
+      "success": true,
+      "detail": "215 words",
+      "original_file": "23-Comedy - Shocking Element from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Filming 24: leaning-into-the-concept",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/filming-24-leaning-into-the-concept.md",
+      "success": true,
+      "detail": "301 words",
+      "original_file": "24-Comedy - Leaning Into The Concept from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Filming 25: unnatural-otherworldly-action",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/filming-25-unnatural-otherworldly-action.md",
+      "success": true,
+      "detail": "116 words",
+      "original_file": "25-Comedy - Unnatural & Otherworldly Action from Harmon Brothers on Vimeo.mp4"
+    },
+    {
+      "label": "Filming 26: audience-shoes",
+      "output": "/home/wassef/courses/harmon-brothers/01-transcripts/filming-editing/filming-26-audience-shoes.md",
+      "success": true,
+      "detail": "216 words",
+      "original_file": "26-Comedy - Audience Shoes from Harmon Brothers on Vimeo.mp4"
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "version": "1.0.0",
+  "created": "2025-09-18",
+  "description": "Maps product types to recommended block combinations. The routing engine for the Funny Ad Factory.",
+  "product_types": [
+    {
+      "type": "embarrassing_problem",
+      "description": "Bathroom, hygiene, health, body odor, intimate products — things people don't want to talk about",
+      "examples": ["Squatty Potty", "Poo-Pourri", "Lume", "Orabrush"],
+      "tone_guidance": "Use humor to make the taboo topic SAFE. Juxtaposition is your best friend — elegant delivery of crude content. The comedy gives PERMISSION to discuss the topic.",
+      "recommended_blocks": {
+        "script": ["HB-script-001", "HB-script-002", "HB-script-004", "HB-script-005", "HB-script-011", "HB-script-012", "HB-script-013", "HB-script-015"],
+        "humor": ["HB-humor-001", "HB-humor-014", "HB-humor-010", "HB-humor-013", "HB-humor-015", "HB-humor-017"],
+        "hook": ["HB-hook-004", "HB-hook-001"],
+        "character": ["HB-char-001", "HB-char-005", "HB-perf-001", "HB-perf-002"],
+        "visual": ["HB-visual-005", "HB-visual-006", "HB-visual-010", "HB-visual-001", "HB-visual-012"],
+        "editing": ["HB-edit-008", "HB-edit-001", "HB-sound-002"],
+        "sell": ["HB-sell-004", "HB-sell-003", "HB-sell-001"]
+      },
+      "key_principle": "The comedy makes the taboo topic approachable. Squatty Potty's fantasy world creates PERMISSION to discuss pooping. Poo-Pourri's elegant character creates contrast with crude content.",
+      "avoid": ["Being too subtle — you need to acknowledge the awkwardness head-on", "Shock jokes that make people wince instead of laugh — ALWAYS test first (HB-humor-014)"]
+    },
+    {
+      "type": "everyday_annoyance",
+      "description": "Products solving daily frustrations — sloppy sleeves, messy cleaning, cooking hassles, organization problems",
+      "examples": ["Cuffed Up", "Zerorez", "FiberFix"],
+      "tone_guidance": "Lead with relatability and empathy. The problem is an ANNOYANCE, not a crisis. Humor should validate the frustration and make the viewer say 'that's SO me.'",
+      "recommended_blocks": {
+        "script": ["HB-script-001", "HB-script-002", "HB-script-005", "HB-script-004", "HB-script-009", "HB-script-011", "HB-script-012", "HB-script-013", "HB-script-015"],
+        "humor": ["HB-humor-020", "HB-humor-006", "HB-humor-017", "HB-humor-019", "HB-humor-015", "HB-humor-016", "HB-humor-009", "HB-inet-001", "HB-inet-002", "HB-inet-003", "HB-inet-004", "HB-inet-005", "HB-inet-006", "HB-inet-007"],
+        "hook": ["HB-hook-001", "HB-hook-005", "HB-hook-009"],
+        "character": ["HB-char-002", "HB-char-003", "HB-char-006", "HB-char-005", "HB-perf-002", "HB-perf-004"],
+        "visual": ["HB-visual-006", "HB-visual-007", "HB-visual-008", "HB-visual-013", "HB-visual-001"],
+        "editing": ["HB-edit-009", "HB-edit-008", "HB-edit-013", "HB-sound-003", "HB-edit-006"],
+        "sell": ["HB-sell-001", "HB-sell-004", "HB-sell-003", "HB-sell-006"]
+      },
+      "key_principle": "Don't fear-monger with small annoyances. The Cuffed Up team rejected the 'kitchen fire' angle because the problem is annoyance, not danger. Match the humor intensity to the problem intensity.",
+      "avoid": ["Fear-mongering with minor problems (HB-humor-015 — pull back)", "Making the problem seem bigger than it is to the point of losing credibility"]
+    },
+    {
+      "type": "tech_gadget",
+      "description": "Technology products, gadgets, apps, devices — things that need clear explanation of how they work",
+      "examples": ["BedJet", "Cubcoats"],
+      "tone_guidance": "Solution-first approach works well — the 'how it works' IS the hook. Use x-ray/cutaway visuals to make technology tangible. Simplify steps to 2-3.",
+      "recommended_blocks": {
+        "script": ["HB-script-001", "HB-script-003", "HB-script-020", "HB-script-014", "HB-script-011", "HB-script-012", "HB-script-013", "HB-script-015"],
+        "humor": ["HB-humor-005", "HB-humor-002", "HB-humor-012", "HB-humor-011", "HB-humor-031"],
+        "hook": ["HB-hook-002", "HB-hook-003", "HB-hook-005"],
+        "character": ["HB-char-001", "HB-char-002", "HB-perf-001"],
+        "visual": ["HB-visual-010", "HB-visual-006", "HB-visual-014", "HB-visual-013"],
+        "editing": ["HB-edit-013", "HB-edit-008", "HB-edit-014", "HB-sound-003", "HB-edit-005"],
+        "sell": ["HB-sell-001", "HB-sell-003", "HB-sell-005", "HB-sell-002"]
+      },
+      "key_principle": "'People don't buy the best products, they buy the products they can understand the fastest.' Simplify everything. The Step Simplification Trick (HB-script-020) is critical here. Use x-ray visuals to make invisible tech visible.",
+      "avoid": ["Industry jargon", "More than 3 steps in the demo", "Assuming the audience understands the technology"]
+    },
+    {
+      "type": "food_supplement_health",
+      "description": "Food products, supplements, health products, vitamins — things people put in their body",
+      "examples": ["Camp Chef Woodwind", "P3 Snacks"],
+      "tone_guidance": "Sensory language and visual appeal are key. For BBQ/food: specificity resonates with enthusiasts. For supplements: credibility and clinical studies drive trust.",
+      "recommended_blocks": {
+        "script": ["HB-script-001", "HB-script-002", "HB-script-014", "HB-script-004", "HB-script-011", "HB-script-012", "HB-script-013", "HB-script-015"],
+        "humor": ["HB-humor-012", "HB-humor-001", "HB-humor-023", "HB-humor-007", "HB-humor-031"],
+        "hook": ["HB-hook-001", "HB-hook-003", "HB-hook-009"],
+        "character": ["HB-char-001", "HB-char-002", "HB-perf-003"],
+        "visual": ["HB-visual-006", "HB-visual-007", "HB-visual-003", "HB-visual-009", "HB-visual-002"],
+        "editing": ["HB-edit-009", "HB-edit-002", "HB-sound-001"],
+        "sell": ["HB-sell-005", "HB-sell-001", "HB-sell-003", "HB-sell-004"]
+      },
+      "key_principle": "For food products, the 'Way Too Specific' joke type (HB-humor-012) resonates with enthusiast audiences. For health products, clinical studies and credibility are the primary sell.",
+      "avoid": ["Making health claims you can't back up", "Being too scientific without humor balance"]
+    },
+    {
+      "type": "fashion_lifestyle",
+      "description": "Clothing, accessories, lifestyle products — things people wear or display",
+      "examples": ["Tommy John", "Cuffed Up (also everyday annoyance)"],
+      "tone_guidance": "The ad itself must BE stylish. 'By Association' rule is critical — every visual element must recommend the product. Aspiration > problem-solving in the hook.",
+      "recommended_blocks": {
+        "script": ["HB-script-001", "HB-script-003", "HB-script-004", "HB-script-018", "HB-script-011", "HB-script-012", "HB-script-013", "HB-script-015"],
+        "humor": ["HB-humor-001", "HB-humor-006", "HB-humor-021", "HB-humor-019"],
+        "hook": ["HB-hook-002", "HB-hook-001", "HB-hook-009"],
+        "character": ["HB-char-003", "HB-char-005", "HB-char-006", "HB-perf-001"],
+        "visual": ["HB-visual-009", "HB-visual-007", "HB-visual-006", "HB-visual-013"],
+        "editing": ["HB-edit-009", "HB-edit-008", "HB-sound-001", "HB-sound-003"],
+        "sell": ["HB-sell-002", "HB-sell-001", "HB-sell-006"]
+      },
+      "key_principle": "The Idealized Model Principle (HB-char-005) is NON-NEGOTIABLE here. The person wearing the product must look aspirational. The ad's visual quality must match the product's value tier. If you're selling style, the ad must BE stylish.",
+      "avoid": ["Showing the product on unappealing models/settings (Easy Cuffs failure)", "Mentioning price for luxury items (build value instead)", "Low production quality — it undermines the brand"]
+    },
+    {
+      "type": "service_software",
+      "description": "SaaS products, online services, apps, platforms — intangible products",
+      "examples": ["ClickFunnels", "VidAngel", "Covenant Eyes", "Chatbooks"],
+      "tone_guidance": "Use satire to expose the absurdity of the old way. Create a Whipping Boy character that represents the status quo. The comparison (old way vs new way) IS the entertainment.",
+      "recommended_blocks": {
+        "script": ["HB-script-001", "HB-script-002", "HB-script-017", "HB-script-014", "HB-script-011", "HB-script-012", "HB-script-013", "HB-script-015"],
+        "humor": ["HB-humor-007", "HB-humor-004", "HB-humor-002", "HB-humor-005", "HB-humor-020", "HB-humor-008", "HB-inet-001", "HB-inet-002", "HB-inet-003", "HB-inet-004", "HB-inet-005", "HB-inet-006", "HB-inet-007"],
+        "hook": ["HB-hook-001", "HB-hook-003", "HB-hook-004"],
+        "character": ["HB-char-001", "HB-char-002", "HB-char-004", "HB-perf-001"],
+        "visual": ["HB-visual-014", "HB-visual-010", "HB-visual-013"],
+        "editing": ["HB-edit-002", "HB-edit-003", "HB-edit-001", "HB-sound-003", "HB-edit-005"],
+        "sell": ["HB-sell-001", "HB-sell-005", "HB-sell-004", "HB-sell-006"]
+      },
+      "key_principle": "Satire (HB-humor-007) is the go-to for services — expose the absurdity of the OLD way to make your service the obvious solution. ClickFunnels vs traditional websites is the masterclass in this approach.",
+      "avoid": ["Getting too technical about features", "Industry jargon ('smart relational algorithm' was flagged as terrible)", "The word 'Introducing' — 'as soon as we introduce a product, 9-11% are gone'"]
+    },
+    {
+      "type": "kids_family",
+      "description": "Products for children, parents, or families — toys, education, family services",
+      "examples": ["Cubcoats", "Chatbooks", "Tomo", "Pimm & Kali"],
+      "tone_guidance": "Empathy-driven. Parents are exhausted — validate their struggle. For kids products: charm and visual wonder can replace traditional joke comedy. The PRIMARY buyer is the parent.",
+      "recommended_blocks": {
+        "script": ["HB-script-001", "HB-script-003", "HB-script-004", "HB-script-009", "HB-script-011", "HB-script-012", "HB-script-013", "HB-script-015"],
+        "humor": ["HB-humor-020", "HB-humor-003", "HB-humor-011", "HB-humor-005", "HB-humor-023", "HB-humor-009"],
+        "hook": ["HB-hook-002", "HB-hook-001", "HB-hook-009"],
+        "character": ["HB-char-002", "HB-char-004", "HB-char-006", "HB-perf-004"],
+        "visual": ["HB-visual-006", "HB-visual-011", "HB-visual-005", "HB-visual-007"],
+        "editing": ["HB-edit-013", "HB-edit-009", "HB-edit-008", "HB-sound-002", "HB-edit-006"],
+        "sell": ["HB-sell-001", "HB-sell-003", "HB-sell-005"]
+      },
+      "key_principle": "Empathy is the primary driver for parent-focused products. Chatbooks' massive comment engagement came from parents feeling SEEN. The straight/foil dynamic between mom and dad keeps energy balanced.",
+      "avoid": ["Making parents feel judged", "Humor that parents wouldn't want their kids to see", "Forgetting that the BUYER (parent) and USER (child) are different people"]
+    },
+    {
+      "type": "luxury_premium",
+      "description": "High-end products, premium positioning, aspirational brands",
+      "examples": ["Purple Mattress (premium positioning)", "Tommy John"],
+      "tone_guidance": "The 'By Association' rule is paramount. Every element must scream quality. Humor can still work — Purple proves premium + funny is possible — but the production must match the price point.",
+      "recommended_blocks": {
+        "script": ["HB-script-001", "HB-script-003", "HB-script-014", "HB-script-009", "HB-script-011", "HB-script-012", "HB-script-013", "HB-script-015"],
+        "humor": ["HB-humor-001", "HB-humor-002", "HB-humor-012", "HB-humor-016", "HB-humor-008"],
+        "hook": ["HB-hook-003", "HB-hook-002", "HB-hook-004"],
+        "character": ["HB-char-001", "HB-char-005", "HB-char-003", "HB-perf-001"],
+        "visual": ["HB-visual-009", "HB-visual-008", "HB-visual-006", "HB-visual-010", "HB-visual-002", "HB-visual-012"],
+        "editing": ["HB-edit-008", "HB-edit-007", "HB-sound-001"],
+        "sell": ["HB-sell-002", "HB-sell-005", "HB-sell-003", "HB-sell-001"]
+      },
+      "key_principle": "Don't mention price (HB-sell-002 — build value instead). The production quality IS the credibility. Purple proved you can be funny AND premium — Goldilocks character in a high-quality production. Self-deprecating authority (HB-humor-016) builds trust without undermining luxury positioning.",
+      "avoid": ["Mentioning price in the video", "Low production quality", "Cheap-looking talent/settings/wardrobe", "Humor that undermines the premium positioning"]
+    }
+  ],
+
+  "universal_blocks": {
+    "description": "These blocks should be applied to EVERY ad regardless of product type",
+    "always_use": [
+      "HB-script-001 — The 7-Part Structure (foundation of every ad)",
+      "HB-script-006 — CTA-in-the-Middle Pattern (place primary CTA mid-video)",
+      "HB-script-007 — Crap Draft Method (kill blank page in 30 minutes)",
+      "HB-script-010 — Beat-by-Beat Flow Template (map timing per beat)",
+      "HB-script-016 — Core Message Template (north star for every decision)",
+      "HB-script-019 — Humor-to-Sell Ratio (point-joke-point-joke metronome)",
+      "HB-script-008 — Modular Writing (always write for platform splits)",
+      "HB-humor-018 — Point-Joke-Point-Joke Metronome (rhythm of sell + comedy)",
+      "HB-humor-022 — Surprise Principle (set expectation, contradict it)",
+      "HB-humor-024 — Show-Don't-Tell Visual Comedy (show the joke visually)",
+      "HB-humor-025 — Rhythm Principle (beat-beat-PUNCHLINE cadence)",
+      "HB-hook-005 — 10-in-10 Method (always brainstorm multiple hooks)",
+      "HB-hook-006 — Hook-to-Retention Bridge (connect hook energy to body)",
+      "HB-hook-008 — Hook Testing (always test 3+ hooks)",
+      "HB-char-005 — Idealized Model (always check aspirational quality)",
+      "HB-visual-004 — Wide Shots (establish context and scale)",
+      "HB-visual-015 — Get the Goods Shot (master product reveal shot)",
+      "HB-edit-004 — J Cuts and L Cuts (speed rhythm with audio overlap)",
+      "HB-edit-010 — Push Till It Breaks (master editing principle)",
+      "HB-edit-012 — Reaction Shot Editing (cut to faces for punctuation)",
+      "HB-sound-003 — Sound-Off Design (always design for muted viewing)",
+      "HB-humor-030 — Comedy Testing Protocol (always test jokes)"
+    ],
+    "always_check": [
+      "HB-humor-026 — Anti-Pattern: Predictable (audit every joke)",
+      "HB-humor-027 — Anti-Pattern: Unclear (audit every joke)",
+      "HB-humor-028 — Anti-Pattern: Trying Too Hard (audit every joke)",
+      "HB-humor-029 — Anti-Pattern: Bad Rhythm (audit script rhythm)",
+      "HB-hook-007 — Platform-Specific Hook Strategy (adapt hook per platform)",
+      "HB-perf-005 — Push Speed of Performance (push delivery speed in takes)",
+      "HB-edit-011 — Sunk Cost Editing Rule (cut expensive scenes that don't work)"
+    ]
+  },
+
+  "combination_patterns": {
+    "description": "Proven block combinations from actual HB ads",
+    "patterns": [
+      {
+        "name": "Juxtaposition + Whipping Boy",
+        "blocks": ["HB-humor-001", "HB-humor-004"],
+        "effect": "Character-driven contrast humor",
+        "example": "Squatty Potty (prince + merman)"
+      },
+      {
+        "name": "Comparison + Broken List",
+        "blocks": ["HB-humor-002", "HB-humor-013"],
+        "effect": "Feature description with surprise ending",
+        "example": "Lume ('Lady parts, man parts, Napoleon Bonapartes')"
+      },
+      {
+        "name": "Runner + 1-2 Punch",
+        "blocks": ["HB-humor-003", "HB-humor-011"],
+        "effect": "Escalating callback with immediate follow-up",
+        "example": "FiberFix (puppy/tissue setup with tagged punchlines)"
+      },
+      {
+        "name": "Satire + Straight/Foil",
+        "blocks": ["HB-humor-007", "HB-humor-005"],
+        "effect": "One character represents absurd status quo",
+        "example": "Zerorez (industry exposé with character dynamics)"
+      },
+      {
+        "name": "Shock + Way Too Specific",
+        "blocks": ["HB-humor-014", "HB-humor-012"],
+        "effect": "Push boundaries with precise detail",
+        "example": "Poo-Pourri (taboo + specific language)"
+      },
+      {
+        "name": "Empathy + Rapid-Fire Refrain",
+        "blocks": ["HB-humor-020", "HB-humor-019"],
+        "effect": "Validate the problem then showcase solutions with brand repetition",
+        "example": "Cuffed Up ('It's not your fault' → 'Get Cuffed Up!' refrain)"
+      },
+      {
+        "name": "Process Shot + Looping Format",
+        "blocks": ["HB-visual-006", "HB-edit-013"],
+        "effect": "10-second transformation that loops for retargeting",
+        "example": "Cubcoats (most successful ad was 10s loop)"
+      },
+      {
+        "name": "Medical Parody + Hook-Problem Fusion",
+        "blocks": ["HB-humor-017", "HB-script-005"],
+        "effect": "Treat trivial problem with mock-seriousness as the hook",
+        "example": "Cuffed Up ('condition known as sloppy sleeves')"
+      }
+    ]
+  },
+
+  "ad_formula": {
+    "description": "The HB ad-building formula extracted from 18 ad analyses",
+    "formula": "Juxtaposition + Exaggeration + [Character Dynamic] + [2-3 Specific Joke Types]",
+    "sweet_spot": "4-5 joke types per ad (never fewer than 3, never more than 7)",
+    "most_common_types": [
+      {"type": "Juxtaposition (HB-humor-001)", "frequency": "67% of ads"},
+      {"type": "Exaggeration (HB-humor-023)", "frequency": "61% of ads"},
+      {"type": "Visual Comedy (HB-humor-024)", "frequency": "56% of ads"},
+      {"type": "Comparison (HB-humor-002)", "frequency": "44% of ads"},
+      {"type": "Runner/Callback (HB-humor-003)", "frequency": "39% of ads"}
+    ]
+  }
+}

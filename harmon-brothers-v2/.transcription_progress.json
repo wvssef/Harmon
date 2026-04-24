@@ -1,0 +1,237 @@
+{
+  "01-01-the-harmon-brothers-structure.md": {
+    "status": "success",
+    "output_file": "01-01-the-harmon-brothers-structure.md",
+    "duration_secs": 3139.14,
+    "word_count": 9941,
+    "speaker_count": 4
+  },
+  "01-02-homework.md": {
+    "status": "success",
+    "output_file": "01-02-homework.md",
+    "duration_secs": 1080.13,
+    "word_count": 3291,
+    "speaker_count": 1
+  },
+  "02-01-getting-to-know-your-customer.md": {
+    "status": "success",
+    "output_file": "02-01-getting-to-know-your-customer.md",
+    "duration_secs": 1489.47,
+    "word_count": 4799,
+    "speaker_count": 5
+  },
+  "04-02-competition-view-ad-library.md": {
+    "status": "error",
+    "error": "Audio extraction failed"
+  },
+  "03-01-testing-your-sales-pitch.md": {
+    "status": "success",
+    "output_file": "03-01-testing-your-sales-pitch.md",
+    "duration_secs": 1236.323265,
+    "word_count": 4028,
+    "speaker_count": 5
+  },
+  "03-02-practice-your-pitch.md": {
+    "status": "success",
+    "output_file": "03-02-practice-your-pitch.md",
+    "duration_secs": 1258.660862,
+    "word_count": 3581,
+    "speaker_count": 3
+  },
+  "03-03-homework.md": {
+    "status": "success",
+    "output_file": "03-03-homework.md",
+    "duration_secs": 765.205,
+    "word_count": 2433,
+    "speaker_count": 1
+  },
+  "04-01-getting-to-know-your-competition.md": {
+    "status": "success",
+    "output_file": "04-01-getting-to-know-your-competition.md",
+    "duration_secs": 1509.157732,
+    "word_count": 4731,
+    "speaker_count": 5
+  },
+  "05-01-identifying-the-problem.md": {
+    "status": "success",
+    "output_file": "05-01-identifying-the-problem.md",
+    "duration_secs": 1988.138333,
+    "word_count": 6449,
+    "speaker_count": 5
+  },
+  "05-02-creating-your-core-message.md": {
+    "status": "success",
+    "output_file": "05-02-creating-your-core-message.md",
+    "duration_secs": 1107.986576,
+    "word_count": 3326,
+    "speaker_count": 3
+  },
+  "05-03-homework.md": {
+    "status": "success",
+    "output_file": "05-03-homework.md",
+    "duration_secs": 1021.333333,
+    "word_count": 3142,
+    "speaker_count": 1
+  },
+  "06-01-presenting-the-problem.md": {
+    "status": "success",
+    "output_file": "06-01-presenting-the-problem.md",
+    "duration_secs": 1493.414603,
+    "word_count": 4515,
+    "speaker_count": 9
+  },
+  "06-02-demonstrate-customers-most-important-problem.md": {
+    "status": "success",
+    "output_file": "06-02-demonstrate-customers-most-important-problem.md",
+    "duration_secs": 1010.393107,
+    "word_count": 3371,
+    "speaker_count": 4
+  },
+  "06-03-homework.md": {
+    "status": "success",
+    "output_file": "06-03-homework.md",
+    "duration_secs": 597.375,
+    "word_count": 1882,
+    "speaker_count": 1
+  },
+  "07-01-presenting-the-solution-part-1.md": {
+    "status": "success",
+    "output_file": "07-01-presenting-the-solution-part-1.md",
+    "duration_secs": 1146.69424,
+    "word_count": 3859,
+    "speaker_count": 6
+  },
+  "07-02-breaking-down-the-how.md": {
+    "status": "success",
+    "output_file": "07-02-breaking-down-the-how.md",
+    "duration_secs": 1647.466667,
+    "word_count": 5354,
+    "speaker_count": 10
+  },
+  "07-03-homework.md": {
+    "status": "success",
+    "output_file": "07-03-homework.md",
+    "duration_secs": 1050.73,
+    "word_count": 3358,
+    "speaker_count": 1
+  },
+  "08-01-presenting-the-solution-part-2.md": {
+    "status": "success",
+    "output_file": "08-01-presenting-the-solution-part-2.md",
+    "duration_secs": 768.04644,
+    "word_count": 2339,
+    "speaker_count": 4
+  },
+  "08-02-depict-the-solution.md": {
+    "status": "success",
+    "output_file": "08-02-depict-the-solution.md",
+    "duration_secs": 512.20898,
+    "word_count": 1667,
+    "speaker_count": 3
+  },
+  "09-01-selling-people-on-your-solution.md": {
+    "status": "success",
+    "output_file": "09-01-selling-people-on-your-solution.md",
+    "duration_secs": 1094.751202,
+    "word_count": 3360,
+    "speaker_count": 5
+  },
+  "09-02-features-and-benefits.md": {
+    "status": "success",
+    "output_file": "09-02-features-and-benefits.md",
+    "duration_secs": 658.448254,
+    "word_count": 2158,
+    "speaker_count": 5
+  },
+  "09-03-homework.md": {
+    "status": "success",
+    "output_file": "09-03-homework.md",
+    "duration_secs": 1335.445,
+    "word_count": 4194,
+    "speaker_count": 1
+  },
+  "10-01-writing-your-hook.md": {
+    "status": "success",
+    "output_file": "10-01-writing-your-hook.md",
+    "duration_secs": 1833.679819,
+    "word_count": 5884,
+    "speaker_count": 7
+  },
+  "10-02-10-hooks-in-10-minutes.md": {
+    "status": "success",
+    "output_file": "10-02-10-hooks-in-10-minutes.md",
+    "duration_secs": 1466.781315,
+    "word_count": 4968,
+    "speaker_count": 5
+  },
+  "10-03-homework.md": {
+    "status": "success",
+    "output_file": "10-03-homework.md",
+    "duration_secs": 1606.506667,
+    "word_count": 4019,
+    "speaker_count": 2
+  },
+  "11-01-establishing-credibility-and-authority.md": {
+    "status": "success",
+    "output_file": "11-01-establishing-credibility-and-authority.md",
+    "duration_secs": 586.234195,
+    "word_count": 1847,
+    "speaker_count": 4
+  },
+  "11-02-credibility-to-reinforce-your-core-message.md": {
+    "status": "success",
+    "output_file": "11-02-credibility-to-reinforce-your-core-message.md",
+    "duration_secs": 693.812245,
+    "word_count": 2171,
+    "speaker_count": 3
+  },
+  "11-03-dealing-with-objections.md": {
+    "status": "success",
+    "output_file": "11-03-dealing-with-objections.md",
+    "duration_secs": 1829.076667,
+    "word_count": 5934,
+    "speaker_count": 3
+  },
+  "11-04-homework.md": {
+    "status": "success",
+    "output_file": "11-04-homework.md",
+    "duration_secs": 1101.246667,
+    "word_count": 3225,
+    "speaker_count": 1
+  },
+  "12-01-call-to-action.md": {
+    "status": "success",
+    "output_file": "12-01-call-to-action.md",
+    "duration_secs": 994.649977,
+    "word_count": 3206,
+    "speaker_count": 5
+  },
+  "12-02-giving-people-time-to-act.md": {
+    "status": "success",
+    "output_file": "12-02-giving-people-time-to-act.md",
+    "duration_secs": 939.293605,
+    "word_count": 2954,
+    "speaker_count": 5
+  },
+  "12-03-writing-the-outro.md": {
+    "status": "success",
+    "output_file": "12-03-writing-the-outro.md",
+    "duration_secs": 136.085,
+    "word_count": 403,
+    "speaker_count": 4
+  },
+  "12-04-homework.md": {
+    "status": "success",
+    "output_file": "12-04-homework.md",
+    "duration_secs": 528.98,
+    "word_count": 1808,
+    "speaker_count": 1
+  },
+  "13-01-writing-and-refining-your-script-part-1.md": {
+    "status": "success",
+    "output_file": "13-01-writing-and-refining-your-script-part-1.md",
+    "duration_secs": 738.092698,
+    "word_count": 2392,
+    "speaker_count": 4
+  }
+}
